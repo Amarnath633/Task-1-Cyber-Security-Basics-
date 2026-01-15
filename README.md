@@ -47,3 +47,13 @@ OWASP Top 10 lists the most critical web application security risks such as:
 #### Data Flow & Attack Points
 Typical application flow:
 
+
+Attacks can occur at user input, authentication logic, backend processing, or database level.
+
+---
+
+### Outcome
+This task helped develop foundational knowledge of cyber security principles, attacker behavior, and real-world attack vectors, which is essential for penetration testing and secure application development.
+
+
+
